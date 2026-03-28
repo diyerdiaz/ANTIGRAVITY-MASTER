@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- figure agrupa imagen + pie de foto de forma semántica -->
+    <figure>
+        <img src="Iyv/Ma.webp" alt="Montañas nevadas en los Andes" loading="lazy" width="800" height="400">
+        <figcaption>Fig. 1 — Los Andes colombianos a 4.000 msnm.</figcaption>
+    </figure>
+
+<!-- picture: Adaptabilidad total -->
+    <picture>
+        <source media="(min-width: 1024px)" srcset="Iyv/descargar.webp">
+        <source media="(min-width: 600px)" srcset="Iyv/tablet.webp">
+        <img src="/Iyv/mobile.webp" alt="Bienvenida al curso">
+    </picture>
+    <svg width="100" height="100" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="40" stroke="var(--gl-accent)" stroke-width="3" fill="transparent" />
+    </svg>
+
+<!-- Video con controles y fallback -->
+    <video controls poster="Iyv/5956089a-a378-4d6f-90b2-93b747f66189.png" width="100%">
+        <source src="Iyv/videoplayback.mp4" type="video/mp4">
+        <source src="tutorial.webm" type="video/webm">
+        Tu navegador no soporta videos. <a href="tutorial.mp4">Descárgalo aquí</a>.
+    </video>
+  
+<!-- Audio minimalista -->
+<audio controls>
+    <source src="podcast.mp3" type="audio/mpeg">
+    Escucha la lección en audio.
+</audio>
+</body>
+</html>
