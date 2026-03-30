@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/enviar" method="post">
+    
+
+    <label for="nombre">Tu nombre:</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Ej: Miguel">
+
+    <button type="submit">Enviar</button>
+</form>
+     
+    <input type="text">       <!-- Texto libre -->
+    <input type="email">      <!-- Valida formato de email -->
+    <input type="password">   <!-- Oculta caracteres -->
+    <input type="number">     <!-- Solo números -->
+    <input type="date">       <!-- Selector de fecha nativo -->
+    <input type="checkbox">   <!-- Casilla de verificación -->
+    <input type="radio">      <!-- Opción única del grupo -->
+    <input type="file">       <!-- Subir archivos -->
+    <input type="range">      <!-- Slider numérico -->
+    <input type="color"> 
+    <form>
+    
+    <input type="text" name="nombre" required>
+    
+    <input type="password" minlength="8" maxlength="20" required>
+
+    <input type="number" min="1" max="100" value="18">
+
+    <input type="text" pattern="[A-Za-z]{3,}" title="Solo letras, mínimo 3">
+    <button type="submit">Validar</button>
+</form>     
+
+
+<select name="ciudad">
+    <option value="">Selecciona una ciudad</option>
+    <option value="bog">Bogotá</option>
+    <option value="med">Medellín</option>
+</select>
+
+
+<textarea name="comentario" rows="4" cols="50"></textarea>
+
+
+<fieldset>
+    <legend>Información Personal</legend>
+    <input type="text" placeholder="Nombre">
+    <input type="text" placeholder="Apellido">
+</fieldset>
+</body>
+</html>
