@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mi primera página con CSS</title>
+    <style>
+        h1 {
+            color: #6d5dfc;
+            font-size: 2rem;
+        }
+
+
+        .tarjeta {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 16px 0;
+        }
+
+        /* Selector de ID: aplica SOLO al elemento con id="resaltado" */
+        #resaltado {
+            color: #00d4b4;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Título con estilo CSS</h1>
+
+    <div class="tarjeta">
+        <p>Esta tarjeta tiene fondo semi-transparente.</p>
+        <p id="resaltado">Este párrafo es verde y negrita.</p>
+    </div>
+
+    <div class="tarjeta">
+        <p>Una segunda tarjeta con el mismo estilo de clase.</p>
+    </div>
+
+</body>
+
+</html>

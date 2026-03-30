@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="c-4.1.css"
+</head>
+<body>
+    <!-- REGLA DE ORO: display:flex va en el CONTENEDOR, no en los hijos -->
+<nav class="navbar">                    <!-- ← El contenedor flex -->
+    <a href="#" class="logo">MiSitio</a>  <!-- ← Flex item 1 -->
+    <ul class="nav-links">                <!-- ← Flex item 2 -->
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Sobre mí</a></li>
+    </ul>
+    <button class="btn-cta">Contacto</button>  <!-- ← Flex item 3 -->
+</nav>
+
+<!-- Con display:flex en .navbar, los 3 hijos directos se alinean en fila -->
+</body>
+</html>

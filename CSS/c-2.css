@@ -1,0 +1,33 @@
+p {
+    color: white;
+}
+
+.destacado {
+    color: gold;
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+}
+
+#mi-seccion {
+    padding: 20px;
+}
+
+section p {
+    margin: 8px 0;
+}
+
+section>h2 {
+    border-bottom: 1px solid;
+}
+
+h2,
+p,
+li {
+    font-family: Inter, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}

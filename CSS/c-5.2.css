@@ -1,0 +1,59 @@
+@keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-12px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 10px rgba(109, 93, 252, 0.2);
+            }
+
+            50% {
+                box-shadow: 0 0 30px rgba(109, 93, 252, 0.8);
+            }
+        }
+
+        @keyframes slide-in-right {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* APLICACIÓN */
+        .icon-float {
+            animation: float 3s ease-in-out infinite;
+            font-size: 40px;
+        }
+
+        .card-glow {
+            animation: pulse-glow 2s ease-in-out infinite;
+            padding: 20px;
+            margin-top: 20px;
+            background: #222;
+            color: white;
+        }
+
+        .notification {
+            animation: slide-in-right 0.4s ease-out forwards;
+            background: #6d5dfc;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }

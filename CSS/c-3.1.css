@@ -1,0 +1,42 @@
+.post {
+    width: 400px;
+    /* Ancho del CONTENT */
+    padding: 20px;
+    /* Espacio interno entre borde y texto */
+    border: 2px solid rgba(109, 93, 252, 0.5);
+    /* Línea visible */
+    margin: 16px auto;
+    /* 16px arriba/abajo + auto para centrar */
+    background: rgba(255, 255, 255, 0.08);
+    /* El padding hereda este color */
+}
+
+/* Reset global recomendado */
+* {
+    box-sizing: border-box;
+}
+
+.glass-card {
+    width: 300px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    /* Con border-box: sigue midiendo 300px exactos */
+    /* Sin border-box: mediaría 300px + 40px padding + 2px border */
+}
+
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-blur: 16px;
+    --accent-primary: #6d5dfc;
+}
+
+.card-premium {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    /* Safari */
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}

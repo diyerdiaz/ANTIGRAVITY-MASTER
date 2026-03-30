@@ -1,0 +1,23 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    /* Eje principal (horizontal) */
+    align-items: center;
+    /* Eje cruzado (vertical) */
+    gap: 1.5rem;
+}
+
+/* Truco pro: centrar completamente */
+.centered-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* flex-wrap: permite que los items salten de línea */
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
